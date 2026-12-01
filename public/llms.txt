@@ -12,3 +12,13 @@ Wickra Pico runs the indicator math no_std on an RP2040 — no OS, no allocator,
 - [wickra-embed](https://github.com/wickra-lib/wickra-embed): The no_std indicator kernel Wickra Pico runs.
 - [Wickra](https://wickra.org): The full std streaming-indicator library.
 - [Docs](https://docs.wickra.org): Documentation for the Wickra core.
+
+## Pages
+
+- [Demo](https://pico.wickra.org/demo): the indicator core running in the browser.
+- [Benchmarks](https://pico.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
+- [About](https://pico.wickra.org/about): what it is, who it is for, how it is built.
+
+## Ecosystem
+
+- [Wickra ecosystem](https://wickra.org/llms.txt): the core library, its documentation and all products built on it.

@@ -4,12 +4,14 @@ title: Wickra Pico — the indicator core, bare-metal on a $5 chip
 titleTemplate: false
 
 hero:
-  name: "Wickra Pico"
+  name: "Wickra Pico "
   text: "The LED blinks on the EMA cross."
   tagline: "Wickra's O(1) indicator core running bare-metal on a $5 Raspberry Pi Pico — an embedded replay feed streams tick-by-tick through the no_std kernel, and on a signal a GPIO LED toggles. A hardware showcase, not a library."
   image:
     src: /wickra-mark.svg
     alt: Wickra Pico
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
