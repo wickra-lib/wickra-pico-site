@@ -15,7 +15,6 @@ Wickra Pico runs the indicator math no_std on an RP2040 — no OS, no allocator,
 
 ## Pages
 
-- [Demo](https://pico.wickra.org/demo): the indicator core running in the browser.
 - [Benchmarks](https://pico.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
 - [About](https://pico.wickra.org/about): what it is, who it is for, how it is built.
 

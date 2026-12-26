@@ -20,8 +20,8 @@ hero:
       text: Flash the firmware
       link: https://github.com/wickra-lib/wickra-pico/releases
     - theme: alt
-      text: Live demo
-      link: /demo
+      text: Kernel cycle counts
+      link: /benchmarks
 
 features:
   - icon: 💡
@@ -89,5 +89,5 @@ Wickra Pico's kernel comes from
 indicator values on the chip are byte-identical to the ones a server or a live
 chart would compute.
 
-> Wickra Pico is a hardware demo, not a trading system, and comes with no warranty —
-> use at your own risk.
+> The prices it blinks to are a feed baked into the firmware, never a live market.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

@@ -1,15 +1,9 @@
 ---
 title: Benchmarks
-description: "wickra-pico is a hardware showcase, not a library: it runs the nostd Wickra signal kernel (an EMA(9)/EMA(21) cross) bare-metal on a Raspberry Pi Pico. The numbers that matter…"
+description: "wickra-pico is a hardware showcase, not a library: it runs the no_std Wickra signal kernel (an EMA(9)/EMA(21) cross) bare-metal on a Raspberry Pi Pico. The numbers that matter…"
 ---
 
-# Benchmarks
-
-::: tip Looking for the indicator library's numbers?
-This page is about Wickra Pico. Wickra's own indicator benchmarks — the
-comparison against TA-Lib, talipp, pandas-ta and the other Rust TA crates —
-live at [wickra.org](https://wickra.org/benchmarks).
-:::
+# Wickra Pico benchmarks
 
 `wickra-pico` is a hardware showcase, not a library: it runs the `no_std` Wickra
 signal kernel (an EMA(9)/EMA(21) cross) bare-metal on a Raspberry Pi Pico. The
@@ -69,5 +63,3 @@ cargo run -p wickra-pico-host --release
 All figures are steady-state, post-warmup, single-update costs. Because every
 update is O(1) with no allocation, the worst-case per-update latency is bounded —
 the property that matters for bare-metal real-time firmware, more than the mean.
-
-The numbers above are the ones in the repository's [`BENCHMARKS.md`](https://github.com/wickra-lib/wickra-pico/blob/main/BENCHMARKS.md), measured with the commands it names.

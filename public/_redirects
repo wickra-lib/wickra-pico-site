@@ -4,3 +4,5 @@
 # request for the old og-banner.png (cached social-share previews, external
 # links) to the current WebP asset instead of serving a stale PNG.
 /og-banner.png  /og-banner.webp  301
+# The indicator demo is the core's, not this product's: one page for it, on wickra.org.
+/demo   https://wickra.org/demo  301
