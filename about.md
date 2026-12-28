@@ -29,12 +29,12 @@ visible end of a determinism contract that runs all the way down to bare metal.
 
 ## Open source
 
-Released under the **MIT OR Apache-2.0** license — permissive, OSI-approved, free
-for any use including commercial. Source, firmware releases and the demo on
-[GitHub](https://github.com/wickra-lib/wickra-pico).
+Firmware source, the host reference it is checked against and the `.uf2` releases are on
+[GitHub](https://github.com/wickra-lib/wickra-pico). License:
+[MIT](https://github.com/wickra-lib/wickra-pico/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/wickra-lib/wickra-pico/blob/main/LICENSE-APACHE).
 
 ## Disclaimer
 
-Wickra Pico is a hardware demo, **not** a trading system, and is provided **as-is
-with no warranty**. It blinks an LED on a synthetic replay feed; it does not give
-financial advice. Use it at your own risk.
+Wickra Pico blinks an LED on a synthetic replay feed; it knows nothing of today's prices.
+The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
